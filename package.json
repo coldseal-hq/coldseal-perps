@@ -1,6 +1,7 @@
 {
   "name": "@coldseal/perps",
   "version": "0.1.0",
+  "license": "Apache-2.0",
   "description": "Keeper, trader library and devnet setup for Coldseal sealed-order perpetuals",
   "type": "module",
   "exports": {
@@ -15,7 +16,9 @@
     "setup:devnet": "node scripts/setup.mjs",
     "test": "node --test test/e2e.test.mjs"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@coldseal/program": "github:coldseal-hq/coldseal-program",
     "@solana/web3.js": "1.98.4",

@@ -40,3 +40,7 @@ COLDSEAL_SO=../coldseal-program/target/deploy/coldseal.so npm test
 ```
 
 It runs setup, the keeper and a full open and close against a local RPC built on LiteSVM.
+
+## License
+
+[Apache-2.0](LICENSE)
