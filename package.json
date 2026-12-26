@@ -1,0 +1,31 @@
+{
+  "name": "@coldseal/perps",
+  "version": "0.1.0",
+  "description": "Keeper, trader library and devnet setup for Coldseal sealed-order perpetuals",
+  "type": "module",
+  "exports": {
+    "./trader": "./src/trader.mjs",
+    "./keeper": {
+      "types": "./src/keeper.d.ts",
+      "default": "./src/keeper.js"
+    }
+  },
+  "scripts": {
+    "keeper": "node src/run-keeper.js",
+    "setup:devnet": "node scripts/setup.mjs",
+    "test": "node --test test/e2e.test.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@coldseal/program": "github:coldseal-hq/coldseal-program",
+    "@solana/web3.js": "1.98.4",
+    "bs58": "6.0.0"
+  },
+  "devDependencies": {
+    "@solana/kit": "8.7.0",
+    "litesvm": "1.6.5"
+  },
+  "overrides": {
+    "toml": "^5.0.1"
+  }
+}
